@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ContextMigrate.csproj" />
+  <Project Path="ContextMigrate.Core/ContextMigrate.Core.csproj" />
+  <Project Path="ContextMigrate.Cli/ContextMigrate.Cli.csproj" />
+  <Project Path="ContextMigrate.Tests/ContextMigrate.Tests.csproj" />
+</Solution>

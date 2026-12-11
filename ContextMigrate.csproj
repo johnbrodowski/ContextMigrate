@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Sibling projects live in subfolders of this root project; keep their files out of this compile. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);ContextMigrate.Core\**;ContextMigrate.Cli\**;ContextMigrate.Tests\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="ContextMigrate.Core\ContextMigrate.Core.csproj" />
+  </ItemGroup>
+
+</Project>
